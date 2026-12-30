@@ -1,0 +1,6 @@
+{
+  "name": "حصريات VIP — اشتراك القناة الخاصة",
+  "description": "صفحة الاشتراك الشهري في قناة حصريات VIP الخاصة عبر شبكة TON مع نسخ المحفظة ورمز QR وتجهيز إيصال التفعيل لتليجرام.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
